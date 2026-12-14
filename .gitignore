@@ -1,0 +1,9 @@
+.pyc
+.env
+.env.*
+venv/
+.venv/
+.vscode/
+*.log
+*.bak
+
